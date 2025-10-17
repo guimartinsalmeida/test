@@ -1,0 +1,138 @@
+{
+  "common": {
+    "edit": "Edit",
+    "delete": "Delete",
+    "create": "Create",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "search": "Search",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "error": "Error",
+    "success": "Success"
+  },
+  "navigation": {
+    "analytics": "Analytics",
+    "promoters": "Promoters",
+    "flows": "Flows",
+    "forms": "Forms",
+    "folios": "Medical Records",
+    "dashboard": "Dashboard"
+  },
+  "header": {
+    "welcome": "Welcome back, {{name}}",
+    "userMenu": "User menu",
+    "settings": "Settings",
+    "logout": "Sign out"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "subtitle": "Overview of system performance and statistics",
+    "metrics": {
+      "totalRecords": "Total Records",
+      "activePromoters": "Active Promoters",
+      "averageCompleteness": "Average Completeness",
+      "averageRating": "Average Rating"
+    },
+    "charts": {
+      "monthlyTrends": "Monthly Trends",
+      "statusDistribution": "Status Distribution",
+      "hospitalPerformance": "Hospital Performance"
+    },
+    "recentActivity": {
+      "title": "Recent Activity"
+    },
+    "topPerformers": {
+      "title": "Top Performers"
+    }
+  },
+  "promoters": {
+    "title": "Promoters",
+    "subtitle": "Manage your medical promoters and their case loads",
+    "createPromoter": "Create Promoter",
+    "searchPlaceholder": "Search by name or hospital...",
+    "promotersCount": "Promoters",
+    "activeCases": "Active Cases",
+    "editSelected": "Edit Selected",
+    "deleteSelected": "Delete Selected",
+    "selectedCount": "selected",
+    "searchResults": "{{count}} promoter found out of {{total}} total",
+    "noPromotersFound": "No promoters found",
+    "adjustSearch": "Try adjusting search terms",
+    "createFirstPromoter": "Start by creating your first promoter",
+    "table": {
+      "promoter": "Promoter",
+      "hospital": "Hospital",
+      "open": "Open",
+      "completed": "Completed",
+      "completeness": "Completeness",
+      "rating": "Rating"
+    },
+    "metrics": {
+      "open": "Open",
+      "completed": "Completed",
+      "completeness": "Completeness",
+      "rating": "Rating"
+    }
+  },
+  "flows": {
+    "title": "Flows",
+    "subtitle": "Design and manage your workflow processes",
+    "createFlow": "Create Flow",
+    "searchPlaceholder": "Search flows by name or description...",
+    "flowsCount": "Flows",
+    "totalNodes": "Total Nodes",
+    "editSelected": "Edit Selected",
+    "deleteSelected": "Delete Selected",
+    "selectedCount": "selected",
+    "searchResults": "{{count}} flow found out of {{total}} total",
+    "noFlowsFound": "No flows found",
+    "adjustSearch": "Try adjusting search terms",
+    "createFirstFlow": "Start by creating your first workflow",
+    "complexity": "Flow Complexity",
+    "steps": "steps",
+    "lastModified": "Last modified",
+    "viewFlow": "View Flow",
+    "table": {
+      "flow": "Flow",
+      "description": "Description",
+      "nodes": "Nodes",
+      "lastModified": "Last Modified"
+    },
+    "metrics": {
+      "nodes": "Nodes",
+      "modified": "Modified"
+    }
+  },
+  "forms": {
+    "title": "Forms",
+    "subtitle": "Create and manage data collection forms",
+    "createForm": "Create Form",
+    "searchPlaceholder": "Search forms by name or description...",
+    "formsCount": "Forms",
+    "totalResponses": "Responses",
+    "editSelected": "Edit Selected",
+    "deleteSelected": "Delete Selected",
+    "selectedCount": "selected",
+    "searchResults": "{{count}} form found out of {{total}} total",
+    "noFormsFound": "No forms found",
+    "adjustSearch": "Try adjusting search terms",
+    "createFirstForm": "Start by creating your first form"
+  },
+  "folios": {
+    "title": "Medical Records",
+    "subtitle": "Manage comprehensive medical records and patient tracking",
+    "createFolio": "Create Record",
+    "searchPlaceholder": "Search by record code, hospital or doctor...",
+    "foliosCount": "Records",
+    "totalHospitals": "Hospitals",
+    "editSelected": "Edit Selected",
+    "deleteSelected": "Delete Selected",
+    "selectedCount": "selected",
+    "searchResults": "{{count}} record found out of {{total}} total",
+    "noFoliosFound": "No records found",
+    "adjustSearch": "Try adjusting search terms",
+    "createFirstFolio": "Start by creating your first medical record"
+  }
+}

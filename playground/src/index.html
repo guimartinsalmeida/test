@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>iFrame APP</title>
+		<script defer src="js/index.js"></script>
+	</head>
+	<body>
+		<nav>
+			<h2>Promoter Admin Addon Navigation</h2>
+			<ul class="nav-bar">
+				<li><a id="menuAction1" class="iframeRouteLink" data-route="/analytics">Analytics Dashboard</a></li>
+				<li><a id="menuAction2" class="iframeRouteLink" data-route="/kpis">Kpis</a></li>
+				<li><a id="menuAction3" class="iframeRouteLink" data-route="/promoters">Promoters Management</a></li>
+				<li><a id="menuAction4" class="iframeRouteLink" data-route="/flows">Flow Management</a></li>
+				<li><a id="menuAction5" class="iframeRouteLink" data-route="/forms">Forms Builder</a></li>
+				<li><a id="menuAction6" class="iframeRouteLink" data-route="/folios">Folios</a></li>
+			</ul>
+			<div class="nav-section">
+				<h3>Test Controls</h3>
+				<ul class="nav-bar">
+					<li><button id="testReadyMessage" class="test-button">Test Ready Message</button></li>
+					<li><button id="testUserUpdate" class="test-button">Test User Update</button></li>
+					<li><button id="testLogout" class="test-button">Test Logout</button></li>
+				</ul>
+			</div>
+		</nav>
+		<header>
+			<h1>Promoter Admin - iFrame Testing</h1>
+			<p id="status">Connecting to addon...</p>
+		</header>
+		<section id="wrapper">
+			<section id="section-container">
+				<iframe id="webAppIFrame" src=""></iframe>
+			</section>
+		</section>
+		<footer>
+			<p>This application is only for testing purposes</p>
+		</footer>
+	</body>
+</html>

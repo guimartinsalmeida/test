@@ -1,0 +1,139 @@
+/* Variables */
+$menu-width: 200px;
+$header-height: 80px;
+$footer-height: 50px;
+$background-color-nav: #333;
+$background-color-header-footer: #444;
+$text-color: white;
+$padding: 20px;
+
+$background-color: #f0f0f0;
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: $background-color;
+}
+
+nav {
+    width: $menu-width;
+    background-color: $background-color-nav;
+    color: $text-color;
+    padding: $padding;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 10px 0;
+}
+
+nav ul li a {
+    color: $text-color;
+    text-decoration: none;
+    display: block;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+nav ul li a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    font-weight: bold;
+}
+
+.nav-section {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-section h3 {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.test-button {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: $text-color;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 12px;
+    transition: background-color 0.2s;
+}
+
+.test-button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+header {
+    height: $header-height;
+    background-color: $background-color-header-footer;
+    color: $text-color;
+    padding: $padding;
+    flex-shrink: 0;
+    margin-left: $menu-width; /* Espacio dejado por el nav */
+}
+
+footer {
+    height: $footer-height;
+    background-color: $background-color-header-footer;
+    color: $text-color;
+    padding: 10px;
+    flex-shrink: 0;
+    margin-left: $menu-width; /* Espacio dejado por el nav */
+}
+
+#wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: $menu-width; /* Espacio dejado por el nav */
+}
+
+#section-container {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    padding: $padding;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+iframe {
+    padding: 30px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid grey;
+    border-radius: 15px;
+}
+
+.nav-bar>li {
+    cursor: pointer;
+}

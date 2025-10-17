@@ -1,0 +1,149 @@
+{
+  "common": {
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "create": "Crear",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "back": "Volver",
+    "search": "Buscar",
+    "loading": "Cargando...",
+    "noResults": "No se encontraron resultados",
+    "error": "Error",
+    "success": "Éxito"
+  },
+  "navigation": {
+    "analytics": "Analíticas",
+    "promoters": "Promotores",
+    "flows": "Flujos",
+    "forms": "Formularios",
+    "folios": "Folios",
+    "dashboard": "Panel de Control"
+  },
+  "header": {
+    "welcome": "Bienvenido de vuelta, {{name}}",
+    "userMenu": "Menú de usuario",
+    "settings": "Configuración",
+    "logout": "Cerrar sesión"
+  },
+  "analytics": {
+    "title": "Analíticas",
+    "subtitle": "Resumen general del rendimiento y estadísticas del sistema",
+    "metrics": {
+      "totalRecords": "Total de Folios",
+      "activePromoters": "Promotores Activos",
+      "averageCompleteness": "Completitud Promedio",
+      "averageRating": "Calificación Promedio"
+    },
+    "charts": {
+      "monthlyTrends": "Tendencias Mensuales",
+      "statusDistribution": "Distribución por Estado",
+      "hospitalPerformance": "Rendimiento por Hospital"
+    },
+    "recentActivity": {
+      "title": "Actividad Reciente"
+    },
+    "topPerformers": {
+      "title": "Mejores Promotores"
+    }
+  },
+  "promoters": {
+    "title": "Promotores",
+    "subtitle": "Gestiona tus promotores médicos y sus cargas de casos",
+    "createPromoter": "Crear Promotor",
+    "searchPlaceholder": "Buscar por nombre o hospital...",
+    "promotersCount": "Promotores",
+    "activeCases": "Casos Activos",
+    "editSelected": "Editar Seleccionados",
+    "deleteSelected": "Eliminar Seleccionados",
+    "selectedCount": "seleccionado",
+    "searchResults": "{{count}} promotor encontrado de {{total}} total",
+    "noPromotersFound": "No se encontraron promotores",
+    "adjustSearch": "Intenta ajustar los términos de búsqueda",
+    "createFirstPromoter": "Comienza creando tu primer promotor",
+    "table": {
+      "promoter": "Promotor",
+      "hospital": "Hospital",
+      "open": "Abiertos",
+      "completed": "Completados",
+      "completeness": "Completitud",
+      "rating": "Calificación"
+    },
+    "metrics": {
+      "open": "Abiertos",
+      "completed": "Completados",
+      "completeness": "Completitud",
+      "rating": "Calificación"
+    }
+  },
+  "flows": {
+    "title": "Flujos",
+    "subtitle": "Diseña y gestiona tus procesos de flujo de trabajo",
+    "createFlow": "Crear Flujo",
+    "searchPlaceholder": "Buscar flujos por nombre o descripción...",
+    "flowsCount": "Flujos",
+    "totalNodes": "Nodos Totales",
+    "editSelected": "Editar Seleccionados",
+    "deleteSelected": "Eliminar Seleccionados",
+    "selectedCount": "seleccionado",
+    "searchResults": "{{count}} flujo encontrado de {{total}} total",
+    "noFlowsFound": "No se encontraron flujos",
+    "adjustSearch": "Intenta ajustar los términos de búsqueda",
+    "createFirstFlow": "Comienza creando tu primer flujo de trabajo",
+    "complexity": "Complejidad del Flujo",
+    "steps": "pasos",
+    "lastModified": "Última modificación",
+    "viewFlow": "Ver Flujo",
+    "table": {
+      "flow": "Flujo",
+      "description": "Descripción",
+      "nodes": "Nodos",
+      "lastModified": "Última Modificación"
+    },
+    "metrics": {
+      "nodes": "Nodos",
+      "modified": "Modificado"
+    }
+  },
+  "forms": {
+    "title": "Formularios",
+    "subtitle": "Crea y gestiona formularios de recolección de datos",
+    "createForm": "Crear Formulario",
+    "searchPlaceholder": "Buscar formularios por nombre o descripción...",
+    "formsCount": "Formularios",
+    "totalResponses": "Respuestas",
+    "editSelected": "Editar Seleccionados",
+    "deleteSelected": "Eliminar Seleccionados",
+    "selectedCount": "seleccionado",
+    "searchResults": "{{count}} formulario encontrado de {{total}} total",
+    "noFormsFound": "No se encontraron formularios",
+    "adjustSearch": "Intenta ajustar los términos de búsqueda",
+    "createFirstForm": "Comienza creando tu primer formulario"
+  },
+  "folios": {
+    "title": "Folios",
+    "subtitle": "Gestiona registros médicos completos y seguimiento de pacientes",
+    "createFolio": "Crear Folio",
+    "searchPlaceholder": "Buscar por código de folio, hospital o doctor...",
+    "foliosCount": "Folios",
+    "totalHospitals": "Hospitales",
+    "editSelected": "Editar Seleccionados",
+    "deleteSelected": "Eliminar Seleccionados",
+    "selectedCount": "seleccionado",
+    "searchResults": "{{count}} folio encontrado de {{total}} total",
+    "noFoliosFound": "No se encontraron folios",
+    "adjustSearch": "Intenta ajustar los términos de búsqueda",
+    "createFirstFolio": "Comienza creando tu primer folio médico"
+  },
+  "kpis": {
+    "title": "KPI's",
+    "subtitle": "Análisis consolidado de rendimiento comercial y operativo.",
+    "metrics": {
+      "totalVentas": "Facturación",
+      "nuevosClientes": "Pacientes Nuevos",
+      "chequePromedio": "Cheque Promedio",
+      "tasaConversion": "Cumplimiento de Metas"
+    }
+  }
+
+}
